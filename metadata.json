@@ -1,0 +1,6 @@
+{
+  "name": "Jinah's Drink — Natural Fruit Drinks",
+  "description": "Fresh, fruity and naturally refreshing Zobo, Fresh Pineapple Juice, and Fresh Watermelon Juice from Jinah's Drink. Order directly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
